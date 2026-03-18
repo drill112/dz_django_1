@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Предсказание на сегодня</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f4f6fb;
+            font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+        }
+
+        .card {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            width: 500px;
+        }
+
+        h1 {
+            margin-bottom: 25px;
+            color: #2c3e50;
+            font-size: 36px;
+        }
+
+        p {
+            font-size: 24px;
+            color: #444;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: #6c63ff;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #574bdb;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Предсказание на сегодня</h1>
+        <p>{{ prediction }}</p>
+        <button onclick="location.reload()">Новое предсказание</button>
+    </div>
+</body>
+</html>
